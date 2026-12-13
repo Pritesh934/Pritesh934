@@ -55,7 +55,7 @@ Working with a global business transformation company, I conducted deep-dive res
 
 # 🛠️ Skills & Certifications
 
-**Certifications:** McKinsey Forward Learning Program (Currently Pursuing), Microsoft Power BI Data Analyst, Google Data Analytics Professional, Google Prompting Essentials, Google AI Essentials, NPTEL: The Joy of Computing Using Python (IIT Madras), NPTEL: Cloud Computing (IIT Kharagpur), IBM AI Developer
+**Certifications:** McKinsey Forward Learning Program, Microsoft Power BI Data Analyst, Google Data Analytics Professional, Google Prompting Essentials, Google AI Essentials, NPTEL: The Joy of Computing Using Python (IIT Madras), NPTEL: Cloud Computing (IIT Kharagpur), IBM AI Developer Specialization
 
 **Job Simulations:** Deloitte - Data Analytics, Tata - GenAI Powered Data Analytics, Tata - Data Visualization for Empowering Businesses, BCG - Introduction to Strategy Consulting, BCG - Data for Decision Makers, KPMG - Career Catalyst: Advisory, Siemens - Project Management, Electronic Arts - Product Management, Citi - Markets Quantitative Analysis
 
