@@ -23,7 +23,7 @@ I am a Data Science Master's student at the University of Texas at Arlington wit
 
 — Arlington, Texas, USA 
 
-— Coursework: Data Visualization, Machine Learning, Big Data Management, Data Science, Probability and Statistics 
+— Coursework: Data Visualization, Machine Learning, Big Data Management, Data Mining, Probability and Statistics, Operations Research
 
 — GPA: 3.667/4.0
 
@@ -33,15 +33,19 @@ I am a Data Science Master's student at the University of Texas at Arlington wit
 
 # 💼 Professional Experience
 
+**Research Analyst Intern, Roll Ice Cream LLC** — **December 2026 – March 2027**
+
+Selected for the Market Intelligence and Global Expansion track supporting Roll Ice Cream LLC (US) and Your Equipment Suppliers (Trinidad & Tobago), I evaluated target countries, cities, and customer segments across 3 markets (US, UK, and the Caribbean) in the food and commercial equipment industry. I researched and vetted distributors, resellers, institutional buyers, training partners, accelerators, and trade shows against structured evaluation criteria, and benchmarked 20+ competitors on products, pricing models, and market positioning to identify commercial growth opportunities. Through weekly opportunity research and peer reviews, I delivered weekly summaries, market opportunity reports, visualizations, and interactive Power BI dashboards to support global expansion decisions.
+
 **Healthcare Analytics Extern, TruBridge** — **May 2026 – August 2026**
 
 Selected for a healthcare analytics externship by TruBridge (via Extern), focused on population health data and applied statistical reporting, I conducted exploratory and statistical data analysis on publicly available healthcare datasets using Python to uncover meaningful infection trends. I leveraged advanced tools like Power BI, ChatGPT, and Claude to streamline data discovery, optimize research prompts, and support the engineering of interactive visualizations, dashboards, and public health reports. By analyzing complex variables such as case counts, demographics, and temporal patterns, I synthesized my findings into comprehensive technical reports and stakeholder presentations covering population insights, data limitations, and actionable public health implications.
 
 **Associate, Compass Group** — **January 2026 – May 2026**
 
-Working part-time as an on-campus associate for a Fortune Global 500 hospitality company, I managed the financial and operational integrity of event protocols and facilitated professional stakeholder engagement. I coordinated the logistical lifecycle for high-priority campus functions, ensuring 100% operational readiness through rigorous compliance tracking and the systematic standardization of site-specific quality assurance protocols. Synthesizing these workflows with administrative precision, I oversaw daily operational data and cross-functional team coordination to consistently represent high-level corporate brand standards across all executed events.
+Working part-time as an on-campus associate for a Fortune Global 500 hospitality company, I directed the logistical lifecycle and administrative workflows for 150+ high-priority corporate and university events, ensuring 100% operational readiness through rigorous resource and compliance tracking. I managed inventory and operations tracking to prevent shortages and keep service delivery on schedule, while maintaining the financial and operational integrity of event protocols and facilitating professional stakeholder engagement. By standardizing site-specific compliance data, quality assurance, and service procedures, I eliminated operational bottlenecks and consistently upheld corporate brand standards across a high-volume enterprise environment.
 
-**Business Development Intern, Orient IT Services** — **May 2024 – August 2024**
+**Business Development Analyst Intern, Orient IT Services** — **May 2024 – August 2024**
 
 At an IT solutions consultancy in Dubai, I collaborated cross-functionally to deliver tailored Cloud, AI, and cybersecurity solutions. I researched Azure cost optimization strategies using resources like Turbo360 and Veryx Cloudmon, contributing to a projected 12% reduction in client IT costs. Additionally, I leveraged Apollo.io and LinkedIn for targeted B2B outreach and developed technical narratives for AI tools like Cogniz, driving a 20% increase in lead generation targets and boosting client engagement by 15%.
 
