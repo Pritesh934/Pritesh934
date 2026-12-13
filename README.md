@@ -19,15 +19,15 @@ Here are some ideas to get you started:
 I am a Data Science Master's student at the University of Texas at Arlington with a background in Computer Engineering. I operate at the intersection of data analytics and business strategy, using SQL, Excel, Python, Power BI, and Tableau to translate complex data into actionable insights. With a history in market research and customer success, I focus on driving business growth through data-informed decision-making. I am currently seeking full-time graduate roles in North America starting in May 2027. Additionally, as a United Arab Emirates Golden Visa holder, I offer flexibility and mobility to work in the Middle East.
 
 # 🎓 Education
-**M.S. in Data Science, The University of Texas at Arlington — May 2027**
+**M.S. in Data Science, The University of Texas at Arlington — August 2025 - May 2027**
 
 — Arlington, Texas, USA 
 
 — Coursework: Data Visualization, Machine Learning, Big Data Management, Data Mining, Probability and Statistics, Operations Research
 
-— GPA: 3.667/4.0
+— GPA: 3.667 / 4.0
 
-**B. Tech in Computer Engineering, Delhi Technological University — June 2025**
+**B. Tech in Computer Engineering, Delhi Technological University — August 2021 - June 2025**
 
 — New Delhi, India
 
